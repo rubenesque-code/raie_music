@@ -8,20 +8,10 @@
 
 	import { updateGlobalFlags } from '$lib/stores';
 
-	import { Caption, ImageGalleryModal, Images, Picture } from '$lib/components';
+	import { Caption, Images, Picture } from '$lib/components';
 	import { BodyContainer, VerticalSpacing } from '$lib/components/layout';
-	import PersonalTestimony from './personal-testimony.svelte';
 	import CompanyTestimony from './company-testimony.svelte';
-
-	const galleryImages = [
-		images.dog_carpet,
-		images.crew_and_artists_red_brick_angels_GMS,
-		images.jill_cumberbatch_mandolin,
-		images.naz_and_nate_warmin_up,
-		images.md_and_producer_chillin_GMS,
-		images.crew_and_artists_red_brick_angels_GMS_2,
-		images.galaxy['christiano-bass']
-	];
+	import PersonalTestimony from './personal-testimony.svelte';
 </script>
 
 <script lang="ts">
@@ -210,8 +200,3 @@
 		</div>
 	{/if}
 </BodyContainer>
-
-<ImageGalleryModal
-	bind:currentIndex={imageModalCurrentImageIndex}
-	bind:isOpen={imageModalIsOpen}
-	images={galleryImages} />
