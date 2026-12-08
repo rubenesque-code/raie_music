@@ -17,6 +17,65 @@ const companyTestimony: CompanyTestimony[] = [
 
 
 const personalTestimony: PersonalTestimony[] = [
+	// --- Autumn '26 additions ---
+	{
+		name: 'Erica Flint',
+		title: 'Actress',
+		aboutHref: 'https://www.newvictheatre.org.uk/productions/the-borrowers-2/',
+		testimony:
+			"I initially worked with Rachel at drama school, and she was such a fantastic teacher that I just had to keep seeing her after I left. The flexibility she offers with lessons is fantastic and she has helped prepare me for singing reels and auditions, as well as working on songs just for fun. In fact, the last lesson we had together was a last-minute prep for an audition - I booked the job a week later! Always full of smiles and vocal techniques that seem to fix anything; Rachel is a fabulous teacher ..."
+	},
+	{
+		name: 'Jody Gadsden',
+		title: 'Lead vocalist with Autoheart',
+		aboutHref: 'https://weareautoheart.com/',
+		testimony:
+			"Rachel's vocal coaching was truly exceptional. Her nurturing approach, combined with her results-driven technique, helped me achieve the strongest voice I've ever had ahead of my 38-date UK, US and Candis tour. My voice never faltered, and my chest, mix and head voice were stronger than ever. More recently, her encouragement, guidance and warm-ups have been invaluable in the studio. I couldn't recommend Rachel more highly!"
+	},
+	{
+		name: 'Ariel Mouyal',
+		title: 'Singer',
+		aboutHref: 'https://www.deezer.com/en/artist/55798',
+		testimony:
+			"After years of singing, I felt I had reached a decent level, but I had hit a plateau. While featuring in a short film, I found myself—completely by chance—in a singing lesson with Rachel; within minutes, Rachel corrected me and showed me a few exercises that immediately improved the resonance of my notes. I had forgotten just how much, no matter what our level, we always need mentorship! And since then, despite the 13,000 km that separate us, I've had the pleasure of taking regular lessons with Rachel via Zoom. They're tailored to me—not a generic singing lesson, but one that focuses directly on the specific details I need to work on; exactly what I needed!"
+	},
+	{
+		name: 'Atlantis Dubois',
+		title: 'Soloist & Backing Vocalist for Jade, Elton John, Natasha Bedingfield and many more',
+		aboutHref: 'https://www.therhythmstudio.co.uk/tutor-atlantis-dubois',
+		testimony:
+			"Rachel has been an incredibly important part of my journey as a singer. She taught me from the age of 12 to 16, and her impact during those formative years was immense. She helped me develop my voice, build confidence, and ultimately get into the college I'd auditioned for. I always felt I got so much out of our lessons, so at 25, I reached back out to reconnect. Since returning to lessons, Rachel has helped me discover so much more about my voice, expand my range, explore new techniques, and break through mental blocks that were holding me back. She has a real ability to challenge and encourage in the right ways, giving fresh perspectives and helping me grow both technically and creatively. I'm so grateful to have found my way back to Rachel. She genuinely cares about helping you grow, not just as a singer, but as an artist, and I couldn't recommend her enough! Thank you"
+	},
+	{
+		name: 'Eliska Jurcikova',
+		title: "Eliska Elley, Actress/Singer and Creative Manager of Silen' Jimm",
+		aboutHref: 'https://hotvox.co.uk/artist/silen-jimm/',
+		testimony:
+			"Rachel is a magician! She's a very knowledgeable singing coach who taught me a lot at drama school and privately. My singing has improved exponentially thanks to Rachel and her vocal exercises. She's the most experienced singing coach I know and I always look forward to lessons with her."
+	},
+	{
+		name: 'Maisie Goulsbra',
+		title: 'Singer',
+		aboutHref: 'https://www.instagram.com/maisiegoulsbra/',
+		testimony:
+			"I've been working with Rachel privately one-to-one for about 5 years or more when I have something specific to work on vocally. She has guided me in expanding my range, helped me learn what voice type I am, find power and prioritise vocal health. She has also signposted me to a suitable choir and offered her experience/provided mentoring with songwriting, releasing and performing. I always feel very comfortable with, and trusting in Rachel. I'm very grateful to have her as my vocal coach."
+	},
+	{
+		name: 'Evie Kerr',
+		title: 'Actress / Singer',
+		aboutHref: 'https://app.spotlight.com/5735-4500-0984',
+		testimony:
+			"Rachel coached me as a slightly nervous singer attempting to improve technique and performance, after a long period of not singing. Her holistic and acting based approach unlocked areas of my voice I was not aware I possessed and increased my confidence massively! She is a positive and encouraging teacher, and I walked away from my lessons feeling like I could tackle anything."
+	},
+	{
+		name: 'Delroy Wright',
+		title: 'Singer Songwriter, MMC CICAS Member',
+		aboutHref: 'https://www.youtube.com/@Dellove_music/videos',
+		testimony:
+			"All you 'wanna' be' singers out there – check out Rachel! She is a warm, friendly, inspiring teacher! I'm a beginner singer and she's helped me so much since I've been working with her. So for all you aspiring singers out there ... check out this lady – she's wicked!!!"
+	},
+
+	// --- Existing entries ---
 	{
 		name: 'Alexandra Rochford',
 		title: 'Singer Songwriter',

@@ -8,10 +8,10 @@
 </script>
 
 <div class="max-w-[65ch]">
-	<div class="flex items-end gap-x-md gap-y-xs flex-wrap">
+	<div class="flex items-baseline gap-x-md gap-y-xs flex-wrap">
 		<h3 class="mt-lg font-medium">
 			<span>{testimony.name} — </span>
-			<span class="inline-block translate-y-[1.5px]">{testimony.title}</span>
+			<span class="inline-block">{testimony.title}</span>
 		</h3>
 
 		{#if testimony.aboutHref}
