@@ -38,7 +38,7 @@
 {#if show}
 	<div
 		class={`fixed z-20 group/panel bottom-0 left-0 w-screen transition-all ease-in-out duration-300 ${
-			closedOrClosing ? '' : 'bg-white'
+			closedOrClosing ? 'pointer-events-none' : 'bg-white'
 		}`}
 		use:onClickOutside={updateMusicPlayer.close}
 		bind:clientHeight={bottomPannelHeight}
@@ -46,10 +46,10 @@
 		<div
 			class="flex justify-between items-center pb-xs transition-all ease-in-out duration-300 px-3 md:px-7 lg:px-11">
 			<div
-				class={`p-xs rounded-sm group/button invisible xs:visible grid place-items-center`}
+				class={`p-xs rounded-sm group/button invisible xs:visible grid place-items-center pointer-events-auto`}
 				style:background="radial-gradient(white, transparent)">
 				<button
-					class={`relative z-10 bg-white/40 pr-xs rounded-sm text-sm sm:text-base transition-colors ease-in-out duration-150 flex items-end gap-xs ${
+					class={`relative z-10  bg-white/40 pr-xs rounded-sm text-sm sm:text-base transition-colors ease-in-out duration-150 flex items-end gap-xs ${
 						closedOrClosing ? 'text-my-black-700 group-hover/panel:text-my-black-900' : ''
 					}`}
 					on:click={() => {
@@ -75,7 +75,7 @@
 			</div>
 
 			<div
-				class="py-xxs px-xs sm:p-xs rounded-xl grid place-items-center"
+				class="py-xxs px-xs sm:p-xs rounded-xl grid place-items-center pointer-events-auto"
 				style:background="radial-gradient(white, transparent)">
 				<button
 					class={`group/button relative flex items-center justify-between transition-all ease-out duration-700  ${
