@@ -6,19 +6,21 @@
 		Gigs,
 		RedBrickAngelNews,
 		NewEP,
-		GrammyAwardsAndMore
+		GrammyAwardsAndMore,
+		StillRunninWild
 	} from './articles';
 	import TitleButton from './_title-button.svelte';
 </script>
 
 <script lang="ts">
 	let showing:
+		| 'still runnin wild'
 		| 'grammy awards'
 		| 'new ep'
 		| 'galaxy'
 		| 'gigs'
 		| 'album launch'
-		| 'red brick angel news' = 'grammy awards';
+		| 'red brick angel news' = 'still runnin wild';
 </script>
 
 <div>
@@ -26,6 +28,15 @@
 
 	<div
 		class="flex items-center flex-wrap gap-x-xxs xs:gap-x-xs sm:gap-x-sm gap-y-xs mt-xs max-w-full overflow-hidden">
+		<TitleButton
+			text="Still Runnin' Wild!"
+			onClick={() => (showing = 'still runnin wild')}
+			isActive={showing === 'still runnin wild'} />
+
+		<span class="text-my-black-50 text-sm">
+			<Icon.DotOutline weight="thin" />
+		</span>
+
 		<TitleButton
 			text="Grammy Awards!"
 			onClick={() => (showing = 'grammy awards')}
@@ -36,7 +47,7 @@
 		</span>
 
 		<TitleButton
-			text="New EP!"
+			text="2025 EP!"
 			onClick={() => (showing = 'new ep')}
 			isActive={showing === 'new ep'} />
 
@@ -45,7 +56,7 @@
 		</span>
 
 		<TitleButton
-			text="Red Brick Angel News"
+			text="Red Brick Angel"
 			onClick={() => (showing = 'red brick angel news')}
 			isActive={showing === 'red brick angel news'} />
 
@@ -75,7 +86,9 @@
 	</div>
 
 	<div class="max-w-[768px] mt-[13px]">
-		{#if showing === 'grammy awards'}
+		{#if showing === 'still runnin wild'}
+			<StillRunninWild />
+		{:else if showing === 'grammy awards'}
 			<GrammyAwardsAndMore />
 		{:else if showing === 'new ep'}
 			<NewEP />

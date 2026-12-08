@@ -79,12 +79,12 @@
 				<div
 					class={`transition-opacity ease-in-out duration-[2700ms] ${!showReview1a ? 'opacity-0' : ''}`}>
 					<ReviewQuote
-						reviewer={{ name: 'Stephen Harrison', org: 'Blues Matters' }}
 						text={[
 							"Red Brick Angel... if you're looking",
 							'for a fine example of Americana',
 							'… this album is right up your music alley … '
-						]} />
+						]}
+						reviewer={{ name: 'Stephen Harrison', org: 'Blues Matters' }} />
 				</div>
 
 				<div
