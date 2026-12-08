@@ -120,14 +120,13 @@
 				<div
 					class={`transition-opacity ease-in-out duration-[2700ms] ${!showReview2a ? 'opacity-0' : ''}`}>
 					<ReviewQuote
-						reviewer={{ name: '', org: '' }}
 						text={[
-							'The first round of voting for the',
-							"Grammy Awards '25 opened with",
-							"Raie's album Red Brick Angel placed",
-							'in the Country & American Roots',
-							'Music for Best Americana Album'
-						]} />
+							'Red Brick Angel album is signed',
+							'to The Big Hug Music Group!!!',
+							'...Raie have been working on...',
+							"our 4th album: Still Runnin' Wild!"
+						]}
+						reviewer={{ name: 'Raie' }} />
 				</div>
 
 				<div

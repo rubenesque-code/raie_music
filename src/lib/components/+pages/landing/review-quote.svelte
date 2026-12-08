@@ -1,10 +1,9 @@
 <script lang="ts" context="module">
-	import { onMount } from 'svelte';
 	import QuoteMarkIcon from './quote-mark-icon.svelte';
 </script>
 
 <script lang="ts">
-	export let reviewer: { name: string; org: string };
+	export let reviewer: { name?: string; org?: string };
 	export let text: string[];
 </script>
 
@@ -27,8 +26,18 @@
 		{/each}
 	</p>
 
-	<p
-		class="pl-md md:pl-lg text-sm lg:text-base mt-sm md:mt-md tracking-wide text-my-black-700 font-light">
-		{reviewer.name} — {reviewer.org}
-	</p>
+	{#if reviewer.name?.length || reviewer.org?.length}
+		<p
+			class="pl-md md:pl-lg text-sm lg:text-base mt-sm md:mt-md tracking-wide text-my-black-700 font-light">
+			{#if reviewer.name?.length}
+				{reviewer.name}
+			{/if}
+			{#if reviewer.name?.length && reviewer.org?.length}
+				—
+			{/if}
+			{#if reviewer.org?.length}
+				{reviewer.org}
+			{/if}
+		</p>
+	{/if}
 </div>
