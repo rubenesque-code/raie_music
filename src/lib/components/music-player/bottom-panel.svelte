@@ -25,6 +25,7 @@
 	$: currentSong = songs_tracks_names_only[musicPlayer.currentTrackIndex];
 
 	$: closedOrClosing = musicPlayer.visibility === 'closed' || musicPlayer.visibility === 'closing';
+	$: console.log('closedOrClosing:', closedOrClosing);
 
 	let bottomPannelHeight: number = 44;
 
