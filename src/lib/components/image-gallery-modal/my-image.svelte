@@ -67,11 +67,7 @@
 		out:fade={{ duration: 500 }}>
 		{#if imageHeight && imageWidth}
 			<div class="bg-my-black-50/10" style:width="{imageWidth}px" style:height="{imageHeight}px">
-				<Picture
-					imageClass={`w-full h-full`}
-					meta={image.src}
-					sizes={`${image.naturalDimensions.width}px`}
-					alt="" />
+				<Picture imageClass={`w-full h-full`} meta={image.src} sizes="100vw" alt="" />
 			</div>
 		{/if}
 

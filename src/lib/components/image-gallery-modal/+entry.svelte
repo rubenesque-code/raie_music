@@ -101,8 +101,7 @@
 										{image}
 										maxHeightPx={contentMaxHeight}
 										maxWidthPx={imageMaxWidthPx}
-										isActive={currentIndex === i}
-										minWidth={i === 0 ? `${800}px` : i === 1 ? `${100}px` : 'auto'} />
+										isActive={currentIndex === i} />
 								</div>
 							</div>
 						{/each}

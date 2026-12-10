@@ -185,7 +185,7 @@
 					}}>
 					<Picture
 						pictureClass="absolute inset-0"
-						imageClass={`grayscale hover:grayscale-0`}
+						imageClass={`grayscale w-full h-full hover:grayscale-0`}
 						meta={image.src}
 						sizes={`${image.naturalDimensions.width}px`}
 						alt="" />
