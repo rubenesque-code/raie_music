@@ -1,14 +1,7 @@
-// $lib/assets/still-running-wild/index.ts
 import nine_years_old from '$assets/images/still-runnin-wild/507421181_10172438482265389_1049945689685448669_n.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
 import rooftop_dog_tee from '$assets/images/still-runnin-wild/IMG_3539.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import chill_out_corner from '$assets/images/still-runnin-wild/IMG_4046.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import wiring_up from '$assets/images/still-runnin-wild/IMG_4055.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import secret_track from '$assets/images/still-runnin-wild/IMG_4065.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import we_done from '$assets/images/still-runnin-wild/IMG_4068.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import wes_and_teddy from '$assets/images/still-runnin-wild/IMG_5396.jpeg?w=400&format=avif;webp;jpg&as=picture&imagetools';
 import jons_schedule from '$assets/images/still-runnin-wild/PHOTO-2026-09-08-22-44-58.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
 import more_touches from '$assets/images/still-runnin-wild/PHOTO-2026-09-12-20-13-50.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
-import en_route_eurostar from '$assets/images/still-runnin-wild/PHOTO-2026-10-31-09-23-41.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
 
 import tom_electric_bass from '$assets/images/still-runnin-wild/PHOTO-2026-12-03-18-16-25.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
 import jon_wolf_mother from '$assets/images/still-runnin-wild/PHOTO-2026-12-03-18-16-26.jpg?w=400&format=avif;webp;jpg&as=picture&imagetools';
@@ -37,14 +30,8 @@ import guide_vocals from '$assets/images/still-runnin-wild/WhatsApp Image 2026-0
 export {
   nine_years_old,
   rooftop_dog_tee,
-  chill_out_corner,
-  wiring_up,
-  secret_track,
-  we_done,
-  wes_and_teddy,
   jons_schedule,
   more_touches,
-  en_route_eurostar,
   tom_electric_bass,
   jon_wolf_mother,
   long_days,

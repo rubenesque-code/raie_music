@@ -332,8 +332,6 @@ export const images = {
 	}
 };
 
-export * from './still-running-wild'
-
 export type ImgAsset = {
 	src: ImgMeta;
 	naturalDimensions: {
